@@ -9,5 +9,4 @@ class MovieBackendApplicationTests {
 	@Test
 	void contextLoads() {
 	}
-
 }
